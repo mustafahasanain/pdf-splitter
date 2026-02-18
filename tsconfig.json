@@ -27,7 +27,6 @@
     "noUncheckedSideEffectImports": true
   },
   "include": [
-    "src",
-    "create-test-pdf.ts"
+    "src"
   ]
 }
